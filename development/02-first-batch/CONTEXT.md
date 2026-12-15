@@ -10,7 +10,9 @@ A researcher can import a fixed library, request a seeded proposal of a chosen s
 
 Use the [product brief](../../docs/design/product-brief.md) and the [preceding stage](../01-foundation/CONTEXT.md). When implementation begins, read that stage’s reviewed handoff.
 
-Agree on candidate identifiers, how prior measurements affect eligibility, and what information the review table needs. Prototype the notebook controls when implementing the example. A count slider or numeric selector and a candidate selector or ID entry field are options.
+Boal assigns each imported candidate a unique, stable ID, including candidates that arrive with an ID. Use the Boal ID in review, manual selection, confirmation, and result matching. Preserve any supplied ID as source metadata for display and traceability. Keep assigned IDs stable as candidates are sorted, filtered, or reloaded. Discuss how prior measurements map to candidates on import and affect eligibility.
+
+Prototype the notebook controls when implementing the example. A count slider or numeric selector and a candidate selector or ID entry field are options.
 
 ## Proposed deliverables
 
@@ -18,6 +20,6 @@ Deliver library import, validation, a seeded baseline, and draft and confirmatio
 
 ## Completion evidence and handoff
 
-Request 25 candidates, remove suggestions and manually enter at least one eligible replacement, then confirm a final list of 20. Verify that exactly those 20 become pending, dropped suggestions remain eligible, and the original proposal and actual confirmed count are recorded. Reordering input rows preserves identity. Exercise both an empty and a populated measurement history.
+Request 25 candidates, remove suggestions and manually enter at least one eligible replacement using its Boal ID, then confirm a final list of 20. Verify that exactly those 20 become pending, dropped suggestions remain eligible, and the original proposal and actual confirmed count are recorded. Import candidates with missing and duplicate source IDs and verify that each receives a distinct Boal ID. Verify that reordering an imported library preserves the assigned IDs. Exercise both an empty and a populated measurement history.
 
 Record the delivered behavior, evidence, and consequential decisions in this stage’s `output/handoff.md` at review.
