@@ -1,8 +1,14 @@
 # Development stages
 
-Boal uses [Interpretable Context Methodology](https://arxiv.org/html/2603.16021v2#S3.SS3) for development. Proposed stages can be sketched in advance. Discuss their outcome, concrete deliverables, and completion evidence with the owner before implementation. Give each stage a numbered directory and a `CONTEXT.md` that points to its inputs and records those agreements. Keep reviewable handoffs under each stage's `output/` and link to the relevant source, tests, and CI evidence.
+Boal uses [Interpretable Context Methodology](https://arxiv.org/html/2603.16021v2#S3.SS3) for development. Proposed stages can be sketched in advance. Discuss their outcome, concrete deliverables, and completion evidence with the owner before implementation.
 
 The [product brief](../docs/design/product-brief.md) records the initial discovery discussion. It is an input to the numbered stages. [Repository instructions](../AGENTS.md) apply across stages.
+
+## Stage folder layout
+
+- Give each stage a numbered directory with a `CONTEXT.md` that names its inputs, the work to do, and the outputs to review. Add links there as the stage acquires reference material or produces outputs.
+- Add `references/` when a stage needs its own durable reference material, such as a design note, template, or specification. For material used across stages, link to its existing location. Add a shared `development/_config/` folder if the development workflow needs shared configuration of its own.
+- Create `output/` when there is work to review or pass on. Put the handoff at `output/handoff.md`, link to the relevant source, tests, and CI evidence, and have the consuming stage point to that handoff in its inputs.
 
 ## Working with stage context
 
