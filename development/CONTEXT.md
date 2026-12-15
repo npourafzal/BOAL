@@ -4,6 +4,20 @@ Boal uses [Interpretable Context Methodology](https://arxiv.org/html/2603.16021v
 
 The [product brief](../docs/design/product-brief.md) records the initial discovery discussion. It is an input to the numbered stages. [Repository instructions](../AGENTS.md) apply across stages.
 
+## Five context layers
+
+The numbered directories are BOAL's development stages. The paper's five layers describe where an agent gets its context when working on any one stage. [ICM architecture](https://arxiv.org/html/2603.16021v2#S3.SS2)
+
+| Layer | Role | BOAL location |
+| --- | --- | --- |
+| 0 | Repository instructions | Root `AGENTS.md` |
+| 1 | Route work to the relevant stage | `development/CONTEXT.md` |
+| 2 | Define the stage's inputs, work, and outputs | The numbered stage's `CONTEXT.md` |
+| 3 | Supply stable guidance and reference material | Linked shared files and stage-local `references/` as needed |
+| 4 | Supply working artifacts for the current task | Linked inputs such as a preceding stage's reviewed `output/handoff.md` |
+
+Start with layers 0–2 to locate and understand the stage. Use its input links to read the references and working artifacts relevant to the current task. Write reviewable outputs to the current stage's `output/` and use the reviewed versions when later work consumes them.
+
 ## Stage folder layout
 
 - Give each stage a numbered directory with a `CONTEXT.md` that names its inputs, the work to do, and the outputs to review. Add links there as the stage acquires reference material or produces outputs.
