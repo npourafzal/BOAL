@@ -4,20 +4,20 @@ Proposed scope for discussion.
 
 ## Outcome
 
-A researcher can import a fixed library, review a seeded proposal, replace a candidate, and confirm the final list.
+A researcher can import a fixed library, request a seeded proposal of a chosen size, and confirm a manually edited list that may be smaller than the proposal.
 
 ## Inputs and discussion
 
 Use the [product brief](../../docs/design/product-brief.md) and the [preceding stage](../01-foundation/CONTEXT.md). When implementation begins, read that stage’s reviewed handoff.
 
-Agree on candidate identifiers, how prior measurements affect eligibility, and what information the review table needs.
+Agree on candidate identifiers, how prior measurements affect eligibility, and what information the review table needs. Prototype the notebook controls when implementing the example. A count slider or numeric selector and a candidate selector or ID entry field are options.
 
 ## Proposed deliverables
 
-Deliver library import, validation, a seeded baseline, and draft and confirmation operations through the installed Python API.
+Deliver library import, validation, a seeded baseline, and draft and confirmation operations through the installed Python API. Let the researcher choose a proposal count, review the suggested IDs, then remove suggestions or manually enter eligible IDs. Show the final count before confirmation and record both the original proposal and the confirmed list. Only the confirmed IDs become pending. Give the notebook example an interactive count and selection control backed by those same operations.
 
 ## Completion evidence and handoff
 
-Start with three candidates, exchange one proposed candidate for another, then confirm. Only the final selections become pending. Reordering input rows preserves identity. Exercise both an empty and a populated measurement history.
+Request 25 candidates, remove suggestions and manually enter at least one eligible replacement, then confirm a final list of 20. Verify that exactly those 20 become pending, dropped suggestions remain eligible, and the original proposal and actual confirmed count are recorded. Reordering input rows preserves identity. Exercise both an empty and a populated measurement history.
 
 Record the delivered behavior, evidence, and consequential decisions in this stage’s `output/handoff.md` at review.

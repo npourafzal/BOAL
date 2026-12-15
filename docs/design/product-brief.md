@@ -18,7 +18,7 @@ The researcher compares two policies from the same initial observations and unde
 ## Prospective campaign
 
 1. Import a screening library and optional prior observations.
-2. Request a draft batch. Review a readable table with candidate identifiers, relevant attributes, and any available selection information.
+2. Choose how many candidates to propose. Review a readable table with candidate identifiers, relevant attributes, and any available selection information. Use the notebook controls to remove suggestions or manually enter eligible candidate IDs, and confirm a smaller list if fewer evaluations are possible.
 3. Revise settings and regenerate the proposal or edit the candidate list directly. Confirm the final list. Only confirmed candidates become pending and ineligible for reselection. Keep both the original proposal and the confirmed list in the campaign history.
 4. Evaluate the selected candidates externally. Submit results as they arrive, including partial or out-of-order results and failed attempts. A repeated submission leaves observations and budget intact. A failed attempt records what happened without supplying an objective value.
 5. Review progress and continue. Show the best measured objective over completed evaluations and counts of available, pending, completed, and failed candidates. Save and resume both an unfinished review and a confirmed batch awaiting results.
