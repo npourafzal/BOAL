@@ -5,16 +5,24 @@
 - The [product brief](../../docs/design/product-brief.md) supplies the first-release goals and user journeys.
 - The [repository instructions](../../AGENTS.md) supply the Git and review conventions.
 
-## Work and deliverables
+## Outcome
 
-1. Establish an importable `boal` package under `src/boal/` with metadata and tool configuration in `pyproject.toml`. Use Hatchling to build wheels and source distributions, and `uv` to set up the contributor environment. Document a standard `pip` installation path for users.
-2. Use Ruff for linting and formatting and `pytest` for tests. Document the setup and check commands in the README and provide contributor guidance.
-3. Configure GitHub Actions on GitHub-hosted runners to run pull-request checks, build the distributions, and install the wheel in a fresh environment. Run a small import example against the installed package.
-4. Keep base dependencies small. Add notebook and plotting dependencies when the tutorial needs them. Record the supported Python range and public license in the repository once decided.
+A contributor can start from a clean checkout, set up the development environment, and reproduce the repository checks. A user can install the built package in a fresh environment and run a small example.
+
+## Specific deliverables
+
+1. An importable `boal` package under `src/boal/`, project metadata in `pyproject.toml`, and buildable wheel and source distributions.
+2. README and contributor instructions covering development setup, quality checks, and installation with `pip`.
+3. A GitHub Actions workflow on GitHub-hosted runners that runs pull-request checks, builds the distributions, and exercises a small example against the installed wheel.
+4. A record of the supported Python range and public license once those decisions are made.
+
+## Current implementation direction
+
+Use the agreed foundation tools as the starting point. Hatchling builds the distributions, `uv` manages the contributor environment, Ruff handles linting and formatting, and `pytest` runs tests. Keep base dependencies small and add notebook and plotting dependencies as the tutorial needs them. Choose implementation details as work proceeds and apply the [stage revision guidance](../CONTEXT.md#working-with-stage-context) when direction changes.
 
 The import example is evidence that the distribution works. Candidates, observations, confirmation, and campaign recovery are the subject of the next design discussion.
 
-## Checks
+## Completion evidence
 
 - Follow the contributor instructions from a clean checkout and run the documented Ruff and pytest checks.
 - Build a wheel and source distribution and verify that the wheel installs in a fresh environment.

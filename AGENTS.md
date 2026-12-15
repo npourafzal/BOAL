@@ -1,6 +1,6 @@
 # Repository instructions
 
-Start at [Development stages](development/CONTEXT.md) for milestone work. Follow the relevant stage contract and the agreed product brief.
+Start at [Development stages](development/CONTEXT.md) for milestone work. Use the relevant stage context and product brief as the current plan. The project owner's latest direction takes precedence over earlier plans. Carry out the requested change and update the affected guidance so the next session starts from the current decision.
 
 ## Git and GitHub
 
