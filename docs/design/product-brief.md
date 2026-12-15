@@ -17,7 +17,7 @@ The researcher compares two policies from the same initial observations and unde
 
 ## Prospective campaign
 
-1. Import a screening library as a CSV with one row per candidate and columns for its inputs and outputs. Populated output cells supply prior observations and null output cells represent unmeasured values. Boal assigns each candidate a stable ID for the campaign and keeps any supplied ID as source metadata.
+1. Import a screening library as a CSV with one row per candidate. Select the input and output columns and choose one output to optimize. Populated output cells supply prior observations and null output cells represent unmeasured values. A missing value in the selected output makes a candidate eligible when its campaign status permits selection. Boal assigns each candidate a stable ID for the campaign and keeps any supplied ID as source metadata.
 2. Choose how many candidates to propose. Review a readable table with candidate identifiers, relevant attributes, and any available selection information. Use the notebook controls to remove suggestions or manually enter eligible candidate IDs, and confirm a smaller list if fewer evaluations are possible.
 3. Revise settings and regenerate the proposal or edit the candidate list directly. Confirm the final list. Only confirmed candidates become pending and ineligible for reselection. Keep both the original proposal and the confirmed list in the campaign history.
 4. Evaluate the selected candidates externally. Submit results as they arrive, including partial or out-of-order results and failed attempts. A repeated submission leaves observations and budget intact. A failed attempt records what happened without supplying an objective value.

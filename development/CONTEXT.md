@@ -35,7 +35,7 @@ Start with layers 0–2 to locate and understand the stage. Use its input links 
 | Stage | Status | Entry point |
 | --- | --- | --- |
 | 01 Foundation | Planning recorded | [Foundation context](01-foundation/CONTEXT.md) |
-| 02 First batch | Proposed | [Stage context](02-first-batch/CONTEXT.md) |
+| 02 First batch | Planning recorded | [Stage context](02-first-batch/CONTEXT.md) |
 | 03 Results and resume | Proposed | [Stage context](03-results-and-resume/CONTEXT.md) |
 | 04 Model-guided selection | Proposed | [Stage context](04-model-guided-selection/CONTEXT.md) |
 | 05 Retrospective comparison | Proposed | [Stage context](05-retrospective-comparison/CONTEXT.md) |
